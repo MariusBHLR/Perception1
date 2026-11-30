@@ -18,7 +18,7 @@ while True:
     if not ret:
         print("frame error")
         break
-    # Treatement image
+    # Image processing
     gray = cv.cvtColor(frame, cv.COLOR_BGR2GRAY)
     img = cv.GaussianBlur(gray, (9, 9), 2)
     #cimg = cv.cvtColor(img, cv.COLOR_GRAY2BGR)
@@ -34,7 +34,7 @@ while True:
         cv.circle(frame, (x, y), r, (0, 255, 0), 3)
         cv.circle(frame, (x, y), 2, (0, 0, 255), 3)
 
-    #resultat
+    #result
     cv.imshow('frame', frame)
     key = cv.waitKey(20) & 0xFF
     if key == 27: #ESC to leave
